@@ -11,9 +11,10 @@ PREREQUISITs:
 
 
 in short : 
-sudo apt install python3 python3-pyshp
-wget -P Downloads/ 'https://download.geonames.org/export/dump/cities500.zip'
+```
+sudo apt install python3 python3-pyshp \
+wget -P Downloads/ 'https://download.geonames.org/export/dump/cities500.zip' \
 python3 makeGLOBE-v10.py
-
+```
 and wait, wait, wait, wait, wait and then click the page10.html and wait wait wait wait wait 
 and be dull!
