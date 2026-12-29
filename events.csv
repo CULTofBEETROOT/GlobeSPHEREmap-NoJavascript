@@ -1,0 +1,11 @@
+name,latitude,longitude,url
+Sample event 1,40.7128,-74.0060,https://en.wikipedia.org/wiki/Paris
+Sample event 2,51.5072,-0.1276,https://en.wikipedia.org/wiki/Paris
+Sample event 3,35.6762,139.6503,https://en.wikipedia.org/wiki/Paris
+Sample event 4,-33.8688,151.2093,https://en.wikipedia.org/wiki/Paris
+Sample event 5,-23.5505,-46.6333,https://en.wikipedia.org/wiki/Paris
+Sample event 6,28.6139,77.2090,https://en.wikipedia.org/wiki/Paris
+Sample event 7,30.0444,31.2357,https://en.wikipedia.org/wiki/Paris
+Sample event 8,55.7558,37.6173,https://en.wikipedia.org/wiki/Paris
+Sample event 9,19.4326,-99.1332,https://en.wikipedia.org/wiki/Paris
+Sample event 10,-1.2921,36.8219,https://en.wikipedia.org/wiki/Paris
